@@ -17,11 +17,11 @@
   <a href="https://contributor.top/find/?login=dragox7"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributor.top%2Fu%2Fdragox7.json&style=for-the-badge" alt="contributor.top public contributions rank" /></a>
 </div>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="dragox/h-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="dragox/h-about-light.svg" /><img src="dragox/h-about-dark.svg" alt="About" /></picture></h2>
+## About
 
 Fourth-year AI student at Jordan University of Science & Technology (JUST). I build practical AI systems from model development through deployment, with a focus on computer vision, MLOps and Arabic NLP. I prefer local-first AI: no API dependency, full control of the pipeline.
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="dragox/h-featured-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="dragox/h-featured-projects-light.svg" /><img src="dragox/h-featured-projects-dark.svg" alt="Featured Projects" /></picture></h2>
+## Featured Projects
 
 <table>
   <tr>
@@ -42,7 +42,7 @@ Fourth-year AI student at Jordan University of Science & Technology (JUST). I bu
   </tr>
 </table>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="dragox/h-skills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="dragox/h-skills-light.svg" /><img src="dragox/h-skills-dark.svg" alt="Skills" /></picture></h2>
+## Skills
 
 **`// AI & Deep Learning`**
 
@@ -73,7 +73,7 @@ Fourth-year AI student at Jordan University of Science & Technology (JUST). I bu
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![NVIDIA CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="dragox/h-github-stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="dragox/h-github-stats-light.svg" /><img src="dragox/h-github-stats-dark.svg" alt="GitHub Statistics" /></picture></h2>
+## GitHub Statistics
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=DRAGOX7&theme=tokyonight&hide_border=true&background=0d0d0d&ring=149D8D&fire=ff6b6b&currStreakLabel=149D8D" alt="GitHub streak stats" />
@@ -87,7 +87,7 @@ Fourth-year AI student at Jordan University of Science & Technology (JUST). I bu
   <img src="https://github-stats-extended.vercel.app/api/wakatime?username=dragox&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=149D8D&text_color=a0cfdf&icon_color=149D8D&layout=compact&langs_count=8" alt="WakaTime coding activity" />
 </div>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="dragox/h-contact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="dragox/h-contact-light.svg" /><img src="dragox/h-contact-dark.svg" alt="Contact" /></picture></h2>
+## Contact
 
 Open to internships and collaborations.
 
