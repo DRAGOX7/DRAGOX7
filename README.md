@@ -36,7 +36,7 @@ Fourth-year AI student at Jordan University of Science & Technology (JUST). I bu
       <a href="https://github.com/DRAGOX7/Anti_uav_detection"><img src="assets/anti-uav-card.jpg" width="100%" alt="Anti-UAV Detection: a drone tracked in a bounding box" /></a>
       <h3><a href="https://github.com/DRAGOX7/Anti_uav_detection">Anti-UAV Detection &amp; Tracking</a></h3>
       <b>Computer vision for drone detection and tracking</b><br/>
-      YOLOv11-S and RT-DETR-R50 with ByteTrack for RGB images and video. MLflow experiment tracking, a Streamlit interface and a Docker-based pipeline.<br/><br/>
+      YOLOv11-S and Faster R-CNN with ByteTrack for RGB images and video. MLflow experiment tracking, a Streamlit interface and a Docker-based pipeline.<br/><br/>
       <code>PyTorch</code> <code>YOLOv11</code> <code>ByteTrack</code> <code>MLflow</code> <code>Docker</code>
     </td>
   </tr>
