@@ -48,6 +48,13 @@ Fourth-year AI student at Jordan University of Science & Technology (JUST). I bu
       Live lyrics, file sharing to your phone, widgets and thirteen looks in one small shape at the top of the screen. Answer Claude Code and Codex from the island. No account, no tracking.<br/><br/>
       <code>C#</code> <code>WPF</code> <code>.NET 10</code> <code>C++</code>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DRAGOX7/JorSenti-LoRA"><img src="assets/jorsenti-card.jpg" width="100%" alt="JorSenti-LoRA: three Jordanian Arabic reviews labelled positive or negative" /></a>
+      <h3><a href="https://github.com/DRAGOX7/JorSenti-LoRA">JorSenti-LoRA — Jordanian Arabic Sentiment</a></h3>
+      <b>Arabic NLP for local slang in food delivery reviews</b><br/>
+      MARBERTv2 fine-tuned with LoRA on 30,000+ Talabat reviews. 93.94% test accuracy, with a <a href="https://huggingface.co/spaces/Dragox2005/JorSenti-LoRA">live demo</a> on Hugging Face Spaces.<br/><br/>
+      <code>PyTorch</code> <code>MARBERTv2</code> <code>LoRA</code> <code>Streamlit</code> <code>Docker</code>
+    </td>
   </tr>
 </table>
 
