@@ -52,7 +52,7 @@ Fourth-year AI student at Jordan University of Science & Technology (JUST). I bu
       <a href="https://github.com/DRAGOX7/JorSenti-LoRA"><img src="assets/jorsenti-card.jpg" width="100%" alt="JorSenti-LoRA: three Jordanian Arabic reviews labelled positive or negative" /></a>
       <h3><a href="https://github.com/DRAGOX7/JorSenti-LoRA">JorSenti-LoRA — Jordanian Arabic Sentiment</a></h3>
       <b>Arabic NLP for local slang in food delivery reviews</b><br/>
-      MARBERTv2 fine-tuned with LoRA on 30,000+ Talabat reviews. 93.94% test accuracy, with a <a href="https://huggingface.co/spaces/Dragox2005/JorSenti-LoRA">live demo</a> on Hugging Face Spaces.<br/><br/>
+      MARBERTv2 fine-tuned with LoRA on 30,000+ Talabat reviews. 93.94% test accuracy, with a <a href="https://jorsenti.vercel.app">live demo</a> in Arabic and English.<br/><br/>
       <code>PyTorch</code> <code>MARBERTv2</code> <code>LoRA</code> <code>Streamlit</code> <code>Docker</code>
     </td>
   </tr>
