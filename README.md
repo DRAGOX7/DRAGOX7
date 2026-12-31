@@ -5,7 +5,7 @@
   <br/>
   <a href="https://www.abdullah-aljafari.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="dragox/name-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="dragox/name-light.svg" /><img src="dragox/name-dark.svg" alt="Abdullah AlJafari" width="720" /></picture></a>
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=149D8D&background=00000000&center=true&vCenter=true&repeat=true&width=700&height=45&lines=AI%20Engineer;Computer%20Vision%20%C2%B7%20MLOps%20%C2%B7%20Arabic%20NLP;Building%20AAOS%20%C2%B7%20Anti-UAV;4th%20Year%20AI%20%40%20JUST%2C%20Jordan" alt="AI Engineer · Computer Vision · MLOps · Arabic NLP" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=149D8D&background=00000000&center=true&vCenter=true&repeat=true&width=700&height=45&lines=AI%20Engineer;Computer%20Vision%20%C2%B7%20MLOps%20%C2%B7%20Arabic%20NLP;Building%20AAOS%20%C2%B7%20Anti-UAV%20%C2%B7%20Skerry;4th%20Year%20AI%20%40%20JUST%2C%20Jordan" alt="AI Engineer · Computer Vision · MLOps · Arabic NLP" />
   <br/>
   <a href="https://www.abdullah-aljafari.me/"><img src="https://img.shields.io/badge/Portfolio-149D8D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/DRAGOX7"><img src="https://img.shields.io/badge/GitHub-DRAGOX7-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -38,6 +38,15 @@ Fourth-year AI student at Jordan University of Science & Technology (JUST). I bu
       <b>Computer vision for drone detection and tracking</b><br/>
       YOLOv11-S and Faster R-CNN with ByteTrack for RGB images and video. MLflow experiment tracking, a Streamlit interface and a Docker-based pipeline.<br/><br/>
       <code>PyTorch</code> <code>YOLOv11</code> <code>ByteTrack</code> <code>MLflow</code> <code>Docker</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DRAGOX7/skerry"><img src="assets/skerry-card.jpg" width="100%" alt="Skerry: the open island playing a song above a small rock in the sea" /></a>
+      <h3><a href="https://github.com/DRAGOX7/skerry">Skerry — Dynamic Island for Windows</a></h3>
+      <b>Native Windows app for music, timers, files and coding agents</b><br/>
+      Live lyrics, file sharing to your phone, widgets and thirteen looks in one small shape at the top of the screen. Answer Claude Code and Codex from the island. No account, no tracking.<br/><br/>
+      <code>C#</code> <code>WPF</code> <code>.NET 10</code> <code>C++</code>
     </td>
   </tr>
 </table>
